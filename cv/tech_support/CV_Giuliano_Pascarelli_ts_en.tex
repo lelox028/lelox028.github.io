@@ -1,0 +1,117 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage{cmap}
+\usepackage[left=1.4cm,top=0.8cm,right=1.4cm,bottom=0.6cm]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\linespread{0.96}
+\hypersetup{
+    colorlinks=true,
+    urlcolor=blue,
+    linkcolor=blue
+}
+
+% ---- Section formatting ----
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\vspace{0.5pt}\hrule]
+\titlespacing{\section}{0pt}{5pt}{2pt}
+
+% ---- Entry header (plain text, no tables, ATS-friendly) ----
+\newcommand{\entryheader}[2]{\textbf{#1}\\ \textit{#2}\\[1pt]}
+% Variant for when the bullet list follows directly
+\newcommand{\entryheaderlist}[2]{\textbf{#1}\\ \textit{#2}}
+
+\begin{document}
+\pagestyle{empty}
+
+% ================= HEADER =================
+\begin{center}
+    {\LARGE \textbf{Giuliano Pascarelli}}\\
+    \vspace{2pt}
+    {\normalsize Remote Technical Support (Help Desk N1--N3) \textbullet\ Bilingual English--Spanish}\\
+    \vspace{1.5pt}
+    \small
+    San Luis, Argentina \textbullet\ giulianopascarelli@gmail.com \textbullet\ +54 2664 857382\\
+    \href{https://lelox028.github.io/}{Portfolio} \textbullet\
+    \href{https://www.linkedin.com/in/giuliano-pascarelli-097100190/}{LinkedIn} \textbullet\
+    \href{https://github.com/lelox028}{GitHub}
+\end{center}
+
+\vspace{2pt}
+\hrule
+
+% ================= PROFESSIONAL PROFILE =================
+\section*{Professional Profile}
+Remote support technician with over 3 years of experience resolving Level 1 to 3 incidents on Windows, Linux, and macOS for users of all skill levels, in English and Spanish. Strong background in root cause analysis, with experience debugging and fixing code, writing technical documentation, and training more than 20 people. Linux is my day-to-day work environment. Available immediately for remote or on-site work.
+
+% ================= EXPERIENCE =================
+\section*{Experience}
+
+\entryheader{English--Spanish Interpreter --- Freelance (remote)}{November 2026 -- Present}
+Remote English--Spanish interpreting services.
+
+\vspace{3pt}
+\entryheaderlist{Backend / Full Stack Developer --- SimpleDevsSL (Open Source Initiative)}{December 2025 -- Present}
+\begin{itemize}[noitemsep, topsep=1pt, partopsep=0pt, leftmargin=16pt]
+    \item Backend development, architecture, and technical planning for open-source software serving the San Luis community, with contributions to frontend, infrastructure, and deployment.
+    \item Collaborative development of Guía Puntana, a web platform available free of charge that connects the community with local services.
+\end{itemize}
+
+\vspace{3pt}
+\entryheaderlist{Independent IT Support and Freelance Web Development --- Local clients, San Luis}{2024 -- Present}
+\begin{itemize}[noitemsep, topsep=1pt, partopsep=0pt, leftmargin=16pt]
+    \item Diagnosed and resolved hardware and software issues on desktop PCs and laptops: maintenance, thermal paste replacement, and basic repairs.
+    \item Developed websites and landing pages for local businesses.
+\end{itemize}
+
+\vspace{3pt}
+\entryheader{Remote Technical Support (N1--N3) / Full Stack Developer / Team Leader --- Aptugo, Warwick, United Kingdom (remote from Argentina)}{February 2021 -- April 2024}
+Founding member of the technical team at a low-code development tools startup; remote support was a daily responsibility alongside development, leadership, and training.
+\begin{itemize}[noitemsep, topsep=1pt, partopsep=0pt, leftmargin=16pt]
+    \item Level 1 to 3 remote technical support for external customers and other developers, in English and Spanish, via Slack, Discord, and video calls with screen sharing.
+    \item Installed, configured, and troubleshot the application on Windows, Linux, and macOS for users ranging from beginners to programmers with years of experience.
+    \item Performed root cause analysis and fixed complex bugs in the code, including an apparently irreproducible failure caused by differences in case sensitivity for file paths across operating systems.
+    \item Wrote technical documentation and contributed to the development of an internal ticketing system (MERN stack) that replaced Jira.
+    \item Onboarded and trained more than 20 team members and delivered courses to customers; Team Leader for up to 3 developers.
+    \item Full stack development (React, Node.js, Express, MongoDB) and REST APIs using agile methodologies (Scrum and Kanban).
+\end{itemize}
+
+% ================= EDUCATION =================
+\section*{Education}
+\textbf{Bachelor's Degree in Computer Science} (in progress) --- Universidad Siglo 21, Córdoba, Argentina\\
+\textit{2024 -- Present (estimated completion: 2027--2028)}\\
+Intermediate degree earned: \textbf{Systems Analyst} (July 2026)\\
+Relevant coursework: Operating Systems, Networks and Communications, Data Structures and Algorithms, Programming I and II.
+
+% ================= TECHNICAL PROFILE =================
+\section*{Technical Profile}
+\textbf{Operating systems:} Linux (advanced, daily use: multiple distributions, MBR/GPT dual boot, partitions and NTFS, Wine), Windows (advanced), macOS (intermediate)\\
+\textbf{Support and troubleshooting:} N1--N3 troubleshooting, root cause analysis, remote support with screen sharing, technical documentation, ticketing (Jira, GitHub Issues)\\
+\textbf{Hardware:} PC assembly and maintenance, thermal paste replacement, basic soldering, equipment and peripheral diagnostics\\
+\textbf{Networking and deployment:} Networking fundamentals, SSH, application deployment (Cloudflare Workers, Render), Docker and virtualization (basic level)\\
+\textbf{Programming:} JavaScript, TypeScript, Java, C, SQL (MySQL), React, Node.js, Git
+
+\vspace{1.5pt}
+\textbf{Languages:} Spanish (native), English (advanced; professional use in technical support and interpretation)
+
+\vspace{1.5pt}
+\textbf{Soft skills:} Clear communication with non-technical users, training and mentoring, independent work in remote environments, problem-solving, and self-directed learning.
+
+% ---------------------------------------------------------------
+% OPTIONAL SECTIONS: uncomment when applicable (do not list anything you have not done)
+% ---------------------------------------------------------------
+% \section*{Projects}
+% \entryheader{Technical Support Playbooks --- Linux, Windows, hardware}{\href{https://github.com/lelox028/REPO-NAME}{github.com/lelox028/REPO-NAME}}
+% Step-by-step troubleshooting guides (MBR/GPT dual boot, NTFS on Linux, Wine, hardware repairs) covering symptoms, tests, and solutions.
+%
+% \section*{Additional Training}
+% Google IT Support Professional Certificate (in progress, estimated completion: MONTH YEAR)\\
+% Cisco Networking Academy: Networking Essentials (in progress)
+
+\end{document}
